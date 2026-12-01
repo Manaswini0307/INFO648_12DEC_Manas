@@ -1,7 +1,7 @@
 import pandas as pd
 import streamlit as st
 
-st.title("Telco customer churn🐧🐧") #you ger penguiun, when you click windows .
+st.title("Telco customer churn🧑") #you ger penguiun, when you click windows .
 
 df = pd.read_csv("Telco_customer_churn.csv")
 
